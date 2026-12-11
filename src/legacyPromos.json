@@ -1,0 +1,45 @@
+{
+  "promotions": [
+    {
+      "code": "SAVE15",
+      "type": "percent",
+      "value": 15,
+      "minSubtotalUsd": 50
+    },
+    {
+      "code": "FLAT20",
+      "type": "flat",
+      "value": 20,
+      "minSubtotalUsd": 60
+    },
+    {
+      "code": "USONLY10",
+      "type": "percent",
+      "value": 10,
+      "regions": ["US"]
+    },
+    {
+      "code": "SAVE15",
+      "type": "flat",
+      "value": 0,
+      "minSubtotalUsd": 0,
+      "legacy": true
+    }
+  ],
+  "bundle": {
+    "minItems": 2,
+    "discountPercent": 12
+  },
+  "regionTaxRates": {
+    "US": 0.08,
+    "CA": 0.13,
+    "UK": 0.2,
+    "NG": 0.075
+  },
+  "currencyRatesFromUsd": {
+    "USD": 1,
+    "EUR": 0.92,
+    "GBP": 0.79,
+    "NGN": 1550
+  }
+}
